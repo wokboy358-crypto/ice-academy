@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ice Academy — управление сайтом</title>
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
+<style>
+:root{--ink:#0B1215;--steel:#4F6B77;--sea:#7CCFE2;--sea2:#4DB8D4;--sea-d:#12809D;--mist:#F1F9FC;--line:#D6EBF2;--white:#fff;--red:#B23A3A;--grad:linear-gradient(135deg,#9BE3F1,#4DB8D4);--sh:0 1px 2px rgba(11,18,21,.05),0 24px 60px -32px rgba(18,128,157,.35)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font:400 15px/1.6 Montserrat,system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,#E3F5FA 0%,#F6FCFE 40%,#E3F5FA 100%);background-attachment:fixed;-webkit-font-smoothing:antialiased}
+h1{font:600 clamp(26px,3.4vw,38px)/1.15 Montserrat,sans-serif;letter-spacing:-.02em;margin:0 0 24px}
+.bar{position:sticky;top:0;z-index:20;background:rgba(11,18,21,.8);-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);color:var(--white);display:flex;align-items:center;gap:12px;padding:12px 24px;flex-wrap:wrap;border-bottom:1px solid rgba(124,207,226,.35)}
+.bar img{height:38px}
+.bar .st{flex:1;min-width:0}
+.btn{display:inline-block;background:var(--ink);color:var(--white);padding:12px 26px;border:1px solid var(--ink);border-radius:999px;font:600 13px Montserrat,sans-serif;cursor:pointer;text-decoration:none;transition:transform .2s,filter .2s}
+.btn:hover{background:#17323c;transform:translateY(-1px)}
+.bar .btn{background:var(--grad);color:var(--ink);border-color:transparent;box-shadow:0 10px 26px -12px rgba(124,207,226,.8)}
+.bar .btn:hover{filter:brightness(1.07);background:var(--grad)}
+.bar .btn.ghost{background:rgba(255,255,255,.08);color:var(--white);border:1px solid rgba(255,255,255,.35);box-shadow:none}
+.bar .btn.ghost:hover{background:rgba(255,255,255,.18)}
+#sv.on{box-shadow:0 0 0 4px rgba(124,207,226,.4),0 10px 26px -12px rgba(124,207,226,.8)}
+.layout{display:grid;grid-template-columns:240px 1fr;max-width:1120px;margin:0 auto;gap:32px;padding:32px 24px 80px}
+.layout>*{min-width:0}
+aside{position:sticky;top:88px;align-self:start;display:grid;gap:4px;background:var(--white);padding:10px;border-radius:24px;box-shadow:var(--sh);border:1px solid var(--line)}
+aside button{display:flex;justify-content:space-between;align-items:center;text-align:left;background:none;border:0;border-radius:16px;padding:12px 16px;font:600 14px Montserrat,sans-serif;color:var(--steel);cursor:pointer;transition:background .2s,color .2s}
+aside button:hover{background:var(--mist);color:var(--ink)}
+aside button.on{background:var(--grad);color:var(--ink)}
+aside i{font-style:normal;font-weight:600;font-size:12px;opacity:.7}
+.card{background:var(--white);border:1px solid var(--line);border-radius:26px;box-shadow:var(--sh);padding:24px 28px 12px;margin-bottom:18px;display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+.card.set{background:linear-gradient(150deg,#C4EBF5 0%,#8FD3E6 100%);border-color:rgba(255,255,255,.6)}
+.card.set label{color:#1B5566}
+.card.set h2{margin:0 0 14px;font:600 18px Montserrat,sans-serif}
+.ch{display:flex;align-items:center;gap:12px;padding-bottom:14px;margin-bottom:10px;border-bottom:1px solid var(--line)}
+.ch .n{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--grad);font:600 12px Montserrat;color:var(--ink);flex:none}
+.ch b{flex:1;min-width:0;font:600 17px Montserrat,sans-serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ctl{display:flex;gap:6px}
+.ctl button,.sm{background:var(--white);border:1px solid var(--line);padding:7px 14px;font:600 12px Montserrat;cursor:pointer;color:var(--ink);border-radius:999px;transition:all .2s}
+.ctl button:hover,.sm:hover{border-color:var(--sea2);background:var(--mist)}
+.ctl .x{color:var(--red)}
+.ctl .x:hover{border-color:var(--red);background:#FFF3F3}
+label{display:grid;gap:6px;font-weight:600;font-size:12px;color:var(--steel);margin-bottom:16px}
+input,select,textarea{font:400 15px Montserrat,sans-serif;padding:12px 16px;border:1px solid #BFE0EA;border-radius:14px;background:var(--mist);color:var(--ink);width:100%}
+textarea{resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--sea2);box-shadow:0 0 0 4px rgba(124,207,226,.35);outline:0;background:var(--white)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--sea-d);outline-offset:3px}
+.ph{display:flex;gap:16px;align-items:flex-start;margin-bottom:16px}
+.ph img{width:120px;height:auto;border-radius:16px;border:1px solid var(--line);display:block}
+.ph .e{width:120px;height:90px;border-radius:16px;border:1px dashed var(--sea2);display:grid;place-items:center;font-size:12px;color:var(--steel);background:var(--mist)}
+.ph div{display:grid;gap:8px;justify-items:start;font-size:12px;color:var(--steel)}
+.up input{display:none}
+.up span{display:inline-block}
+.hint{font-weight:400;color:var(--steel);font-size:13px;margin:-6px 0 16px}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--white);padding:13px 26px;font:600 14px Montserrat,sans-serif;border-radius:999px;z-index:30;box-shadow:0 16px 40px -12px rgba(11,18,21,.5)}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}.hd h1{margin:0}.hd .btn{flex:none}.empty{color:var(--steel);font-weight:400;margin:0 0 20px}
+@media(max-width:780px){.hd{flex-wrap:wrap;gap:12px}.hd .btn{margin-left:auto;padding:10px 18px}body{font-size:14px}.bar img{height:30px}.bar .btn{padding:9px 14px;font-size:12px}.bar{gap:8px;padding:10px 14px;flex-wrap:nowrap}.ch{flex-wrap:wrap}.ch b{flex:1 1 60%;font-size:16px}.ctl{width:100%}.ctl button{flex:1}.card{padding:18px 16px 6px;border-radius:22px}.ph{flex-wrap:wrap}.layout{padding:18px 14px 60px;grid-template-columns:1fr;gap:18px}aside{position:static;display:flex;overflow-x:auto;gap:4px;border-radius:20px;padding:8px}aside button{white-space:nowrap;gap:8px;padding:10px 14px}}</style>
+</head>
+<body>
+<div class="bar"><img src="../assets/logo-light.png" alt="Ice Academy"><span class="st"></span><a class="btn ghost" href="../" target="_blank">Открыть сайт</a><button class="btn" id="sv">Сохранить</button></div>
+<div class="layout"><aside id="nav"></aside><main id="main"></main></div>
+<script src="../data.js"></script>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const SCH={
+classes:{t:'Занятия',one:'занятие',h:['title','type'],d:{type:'Новичкам',title:'',text:''},f:[['type','Тип занятия','s',[['Новичкам','Новичкам'],['Любителям','Любителям'],['Спорт и разряды','Спорт и разряды']]],['title','Название (необязательно)','t'],['text','Описание','a']]},
+schedule:{t:'Расписание',one:'группу',setT:'Пояснение под расписанием',set:[['scheduleNote','Текст под таблицей','a']],h:['group'],d:{season:'',group:'',days:'',coach:''},f:[['season','Сезон (показывается кнопкой над расписанием)','l'],['group','Группа (например: Группа 1: спортсмены, 2-й спортивный и старшая)','t'],['days','Дни и время: по одной строке на день, например «Пн: 14:00 лёд, 15:15 ОФП»','a'],['coach','Тренер (необязательно, колонка на сайте появится сама)','t']]},
+competitions:{t:'Соревнования',one:'соревнование',h:['title','type'],d:{type:'Наши турниры',title:'',text:'',links:'',photo:''},f:[['type','Тип соревнования','s',[['Наши турниры','Наши турниры'],['Любительские старты','Любительские старты'],['Прошедшие','Прошедшие']]],['title','Название','t'],['text','Описание','a'],['links','Ссылки: по одной в строке, формат «название | адрес»','a'],['photo','Фото (необязательно)','p']]},
+camps:{t:'Сборы и интенсивы',one:'сбор',setT:'Вступление раздела',set:[['campsIntro','Текст над сборами','a']],h:['title'],d:{type:'Сбор',dates:'',title:'',place:'',who:'',program:'',seats:'',photo:''},f:[['type','Тип мероприятия (подпись над датой)','s',[['Сбор','Сбор'],['Интенсив','Интенсив']]],['dates','Даты','t'],['title','Название','t'],['place','Место','t'],['who','Для кого','t'],['program','В программе','t'],['seats','Количество мест','t'],['photo','Фото (необязательно)','p']]},
+coaches:{t:'Тренеры и спортсмены',one:'человека',h:['name'],d:{kind:'coach',name:'',role:'',text:'',photo:''},f:[['kind','Раздел','s',[['coach','Тренер'],['athlete','Спортсмен']]],['name','Имя','t'],['role','Должность или звание','t'],['text','Описание','a'],['photo','Плакат или фото','p']]},
+reviews:{t:'Отзывы',one:'отзыв',h:['author'],setT:'Рейтинг на Яндекс Картах',set:[['rating','Рейтинг катка','t'],['ratingCount','Количество оценок','t'],['yandexUrl','Ссылка на карточку в Яндекс Картах','t']],d:{text:'',author:''},f:[['text','Текст отзыва','a'],['author','Подпись: имя, кто','t']]},
+docs:{t:'Документы',one:'документ',h:['title'],d:{title:'',url:''},f:[['title','Название','t'],['url','Файл или ссылка','u']]}
+};
+let D,cur='classes',PEND={},PREV={},dirty=false;
+const ensure=()=>{Object.keys(SCH).forEach(k=>D[k]=D[k]||[]);D.settings=D.settings||{}};
+D=JSON.parse(JSON.stringify(window.SITE||{}));ensure();
+const mark=()=>{dirty=true;$('#sv').classList.add('on')};
+const slug=s=>{const m={а:'a',б:'b',в:'v',г:'g',д:'d',е:'e',ё:'e',ж:'zh',з:'z',и:'i',й:'y',к:'k',л:'l',м:'m',н:'n',о:'o',п:'p',р:'r',с:'s',т:'t',у:'u',ф:'f',х:'h',ц:'c',ч:'ch',ш:'sh',щ:'sch',ы:'y',э:'e',ю:'yu',я:'ya'};return (String(s).toLowerCase().replace(/[а-яё]/g,c=>m[c]||'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''))||'file'};
+function fld(l,t,a,v,o){
+ if(t==='l')return `<label>${l}<input ${a} value="${esc(v)}" list="seasons"></label>`;
+ if(t==='t')return `<label>${l}<input ${a} value="${esc(v)}"></label>`;
+ if(t==='a')return `<label>${l}<textarea ${a} rows="3">${esc(v)}</textarea></label>`;
+ if(t==='s')return `<label>${l}<select ${a}>${o.map(x=>`<option value="${x[0]}"${x[0]===v?' selected':''}>${x[1]}</option>`).join('')}</select></label>`;
+ if(t==='p')return `<div class="ph">${v?`<img src="${esc(PREV[v]||'../'+v)}" alt="">`:'<div class="e">нет фото</div>'}<div><label class="sm up"><span>${v?'Заменить':'Выбрать'} файл</span><input type="file" accept="image/*" ${a.replace('data-k','data-up="img" data-k')}></label>${v?`<button class="sm" data-act="clr" ${a}>Убрать</button><span>${esc(v)}</span>`:''}<span>Сохраняется целиком, без обрезки</span></div></div>`;
+ if(t==='u')return `<label>${l}<input ${a} value="${esc(v)}" placeholder="docs/файл.pdf или https://…"></label><label class="sm up" style="justify-self:start;margin-bottom:14px"><span>Загрузить файл с компьютера</span><input type="file" ${a.replace('data-k','data-up="doc" data-k')}></label>`;
+}
+const hd=(s,it)=>s.h.map(k=>it[k]).find(Boolean)||'Без названия';
+function card(s,it,i){
+ const a=`data-i="${i}" data-k=`;
+ return `<div class="card"><div class="ch"><span class="n">${i+1}</span><b id="h${i}">${esc(hd(s,it))}</b><span class="ctl"><button data-act="up" data-i="${i}" title="Выше">↑</button><button data-act="dn" data-i="${i}" title="Ниже">↓</button><button class="x" data-act="del" data-i="${i}">Удалить</button></span></div>${s.f.map(([k,l,t,o])=>fld(l,t,a+`"${k}"`,it[k],o)).join('')}</div>`
+}
+function render(){
+ const s=SCH[cur],a=D[cur];
+ $('#nav').innerHTML=Object.keys(SCH).map(k=>`<button data-tab="${k}" class="${k===cur?'on':''}">${SCH[k].t}<i>${D[k].length}</i></button>`).join('');
+ $('#main').innerHTML=`<div class="hd"><h1>${s.t}</h1><button class="btn" data-act="add">+ Добавить ${s.one}</button></div>${s.set?`<div class="card set"><h2>${s.setT||'Тексты раздела'}</h2>${s.set.map(([k,l,t])=>fld(l,t,`data-s="1" data-k="${k}"`,D.settings[k])).join('')}</div>`:''}`+(a.length?'':'<p class="empty">Пока ничего не нашлось.</p>')+a.map((it,i)=>card(s,it,i)).join('')+`<datalist id="seasons">${[...new Set(D.schedule.map(r=>r.season).filter(Boolean))].map(x=>`<option value="${esc(x)}">`).join('')}</datalist>`;
+}
+$('#nav').onclick=e=>{const b=e.target.closest('[data-tab]');if(b){cur=b.dataset.tab;render();scrollTo(0,0)}};
+$('#main').oninput=e=>{const t=e.target;if(t.dataset.k==null)return;const s=SCH[cur];if(t.dataset.s){D.settings[t.dataset.k]=t.value;mark();return}const it=D[cur][t.dataset.i];it[t.dataset.k]=t.value;if(s.h.includes(t.dataset.k))$('#h'+t.dataset.i).textContent=hd(s,it);mark()};
+$('#main').onclick=e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=D[cur],i=+b.dataset.i,x=b.dataset.act;
+ if(x==='add'){const d={...SCH[cur].d};if(cur==='schedule'&&a.length)d.season=a[0].season;a.unshift(d);mark();render();document.querySelector('.card:not(.set)').scrollIntoView({block:'center'});return}
+ if(x==='del'){if(!confirm('Удалить «'+hd(SCH[cur],a[i])+'»? Это можно будет отменить, только не сохраняя изменения.'))return;a.splice(i,1)}
+ if(x==='clr')a[i][b.dataset.k]='';
+ if(x==='up'&&i>0)[a[i-1],a[i]]=[a[i],a[i-1]];
+ if(x==='dn'&&i<a.length-1)[a[i+1],a[i]]=[a[i],a[i+1]];
+ mark();render()};
+async function img(f,mw){const bm=await createImageBitmap(f),w=Math.min(mw||640,bm.width),h=Math.round(bm.height*w/bm.width),c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,w,h);x.drawImage(bm,0,0,w,h);return new Promise(r=>c.toBlob(r,'image/jpeg',.82))}
+$('#main').onchange=async e=>{const t=e.target,u=t.dataset.up;if(!u||!t.files[0])return;const f=t.files[0],it=D[cur][t.dataset.i];let b=f,p;
+ try{if(u==='img'){b=await img(f,cur==='coaches'?640:900);p=(cur==='coaches'?'assets/coaches/':'assets/photos/')+slug(it.name||it.title||'foto')+'-'+Date.now().toString(36)+'.jpg'}
+ else{const m=f.name.match(/^(.*?)(\.[^.]*)?$/);p='docs/'+slug(m[1])+(m[2]||'').toLowerCase();if(!it.title)it.title=m[1]}}catch(err){alert('Не удалось обработать файл: '+err.message);return}
+ PEND[p]=b;PREV[p]=URL.createObjectURL(b);it[t.dataset.k]=p;mark();render()};
+function dl(name,blob){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click()}
+$('#sv').onclick=()=>{
+ const js=new Blob(['window.SITE='+JSON.stringify(D,null,1)+';\n'],{type:'text/javascript'});
+ dl('data.js',js);for(const p in PEND)dl(p.split('/').pop(),PEND[p]);
+ PEND={};dirty=false;$('#sv').classList.remove('on');toast('Сохранено')};
+function toast(t){const e=document.createElement('div');e.className='toast';e.textContent=t;document.body.append(e);setTimeout(()=>e.remove(),2000)}
+addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
+render();
+</script>
+</body>
+</html>

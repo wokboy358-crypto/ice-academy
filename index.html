@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ice Academy — академия фигурного катания в Ростове-на-Дону</title>
+<meta name="description" content="Фигурное катание в Ростове-на-Дону от первых шагов на льду до спортивных разрядов. В команде тренеров мастера спорта России и КМС. Первое занятие бесплатно.">
+<link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" type="image/png" href="assets/icon-192.png" sizes="192x192"><link rel="icon" type="image/png" href="assets/icon-512.png" sizes="512x512"><link rel="apple-touch-icon" href="assets/icon-180.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#0B1215"><meta property="og:type" content="website"><meta property="og:title" content="Ice Academy — академия фигурного катания в Ростове-на-Дону"><meta property="og:description" content="От первых шагов на льду до спортивных разрядов. Первое занятие бесплатно."><meta property="og:image" content="assets/icon-512.png"><script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsActivityLocation","name":"Ice Academy","telephone":"+79034018485","description":"Академия фигурного катания в Ростове-на-Дону","logo":"assets/icon-512.png","image":"assets/icon-512.png","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Ростовская область","addressLocality":"с. Чалтырь","streetAddress":"ул. Синявская, 19Б"},"sameAs":["https://vk.ru/ice_academy_rnd","https://max.ru/join/uAiA7mZGc--AWpriT_0dANEnmxaUpfBRInEZXxhdtJI"]}</script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
+<style>
+:root{--ink:#0B1215;--steel:#4F6B77;--sea:#7CCFE2;--sea2:#4DB8D4;--sea-d:#12809D;--mist:#F1F9FC;--line:#D6EBF2;--white:#fff;--grad:linear-gradient(135deg,#9BE3F1,#4DB8D4);--sh:0 1px 2px rgba(11,18,21,.05),0 24px 60px -32px rgba(18,128,157,.35)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;font:400 16px/1.7 Montserrat,system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,#E3F5FA 0%,#F6FCFE 40%,#E3F5FA 100%);background-attachment:fixed;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;font-weight:600;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(34px,5.2vw,60px);line-height:1.08;margin-bottom:28px}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.15;margin-bottom:32px}
+h3{font-size:19px;line-height:1.3}
+.top{position:sticky;top:0;z-index:50;background:rgba(11,18,21,.78);-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);color:var(--white)}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px}
+header img{height:46px;width:auto;display:block}
+nav a{margin-left:26px;text-decoration:none;font-size:14px;font-weight:500;color:#D5ECF3;transition:color .2s}
+nav a:hover{color:var(--sea)}
+nav a:last-child{background:var(--grad);color:var(--ink)!important;padding:9px 20px;border-radius:999px;border:0!important;font-weight:600!important}
+nav a:last-child:hover{filter:brightness(1.08)}
+.blade{height:1px;background:linear-gradient(90deg,transparent,var(--sea),transparent);transform-origin:center;animation:blade 1.8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes blade{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dark{color:var(--white);background:radial-gradient(900px 520px at 85% 15%,rgba(124,207,226,.38),transparent 62%),linear-gradient(135deg,#0B1215 0%,#0C222B 55%,#12485A 100%);border-radius:0 0 48px 48px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding:88px 0 104px}
+.lead{color:#B9DCE6;font-weight:300;font-size:18px;max-width:46ch;margin:0 0 36px}
+.note{color:#8FC3D2;font-size:13px;margin:18px 0 0}
+.hero-img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:32px}
+.btn{display:inline-block;background:var(--ink);color:var(--white);padding:16px 32px;border:1px solid var(--ink);border-radius:999px;text-decoration:none;font:600 14px Montserrat,sans-serif;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{background:#17323c;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);margin-left:12px}
+.btn.ghost:hover{background:var(--ink);color:var(--white)}
+.dark .btn{background:var(--grad);color:var(--ink);border-color:transparent;box-shadow:0 12px 30px -12px rgba(124,207,226,.7)}
+.dark .btn:hover{filter:brightness(1.07)}
+.dark .btn.ghost{background:rgba(255,255,255,.08);color:var(--white);border:1px solid rgba(255,255,255,.35);box-shadow:none}
+.dark .btn.ghost:hover{background:rgba(255,255,255,.18)}
+input:focus-visible,select:focus-visible,textarea:focus-visible,.btn:focus-visible,a:focus-visible,summary:focus-visible,.seas button:focus-visible{outline:2px solid var(--sea-d);outline-offset:3px}
+.dark a:focus-visible,.dark .btn:focus-visible,.top a:focus-visible{outline-color:var(--sea)}
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:28px 0 0}
+.proof>div{background:var(--white);border-radius:24px;padding:26px 24px;box-shadow:var(--sh);border:1px solid var(--line)}
+.proof b{display:block;font:600 17px/1.3 Montserrat,sans-serif;margin-bottom:6px;color:var(--ink)}
+.proof span{color:var(--steel);font-size:14px;font-weight:400}
+section{background:var(--white);border-radius:36px;padding:64px 56px;margin:28px 0;box-shadow:var(--sh);border:1px solid rgba(255,255,255,.8)}
+#classes,#camps,#apply{background:linear-gradient(160deg,#E4F6FB,#F7FCFE)}
+#schedule{background:linear-gradient(150deg,#C4EBF5 0%,#8FD3E6 100%);border-color:rgba(255,255,255,.5)}
+#docs{background:radial-gradient(600px 300px at 90% 0%,rgba(124,207,226,.35),transparent 70%),linear-gradient(135deg,#0B1215,#0F3340);color:var(--white);border:0}
+#docs h2{color:var(--white)}
+.row{display:grid;grid-template-columns:260px 1fr;gap:32px;padding:26px 30px;background:var(--mist);border-radius:22px;margin-bottom:12px}
+#classes .row,#camps .row{background:var(--white);box-shadow:0 1px 2px rgba(11,18,21,.04)}
+.row p{margin:0;color:var(--steel);font-weight:400}
+.row a,.small a,.none a,details a{color:var(--sea-d);font-weight:600;text-underline-offset:3px}
+.ev b{color:var(--ink);font-weight:600}
+.small{color:var(--steel);font-size:14px;font-weight:400}.dys{display:flex;flex-wrap:wrap;gap:8px}.dy{background:var(--mist);border:1px solid var(--line);border-radius:16px;padding:10px 14px;min-width:118px}.dy b{display:block;font:700 11.5px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--sea-d);margin-bottom:4px}.dy span{display:block;font-size:13px;line-height:1.55;color:var(--ink)}.dy i{font-style:normal;font-weight:700}.gs{color:var(--steel);font-size:13px;font-weight:400}.row h3 .tg{display:block;font:700 11.5px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--sea-d);margin-bottom:4px}.evi{display:block;width:100%;max-width:460px;height:auto;border-radius:18px;margin:0 0 12px}section .lead{color:var(--steel);font-weight:400}
+#schedule .small{color:#1B5566}
+.none{color:var(--steel);font-weight:400;margin:0}
+.seas{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.seas button{border:0;background:rgba(255,255,255,.65);padding:11px 22px;font:600 14px Montserrat,sans-serif;border-radius:999px;cursor:pointer;color:#1B5566;transition:background .2s}
+.seas button:hover{background:#fff}
+.seas button.on{background:var(--ink);color:var(--white)}
+.tw{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0 10px;width:100%;min-width:680px;font-size:15px}
+th{text-align:left;padding:4px 18px;font-weight:600;color:#1B5566;font-size:13px}
+td{text-align:left;padding:20px 18px;background:var(--white);vertical-align:top}
+td:first-child{border-radius:20px 0 0 20px}
+td:last-child{border-radius:0 20px 20px 0}
+td a{display:inline-block;padding:9px 18px;border-radius:999px;background:var(--ink);color:var(--white);text-decoration:none;font-size:13px;font-weight:600;white-space:nowrap}
+td a:hover{background:#17323c}
+.ladder{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0;padding:0;list-style:none}
+.ladder li{padding:9px 18px;border-radius:999px;font-size:14px;font-weight:500;background:var(--white);border:1px solid var(--line)}
+.car{position:relative}
+.coaches{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;align-items:flex-start;padding:2px}
+.coaches::-webkit-scrollbar{display:none}
+.coaches>div{flex:0 0 calc((100% - 52px)/3);min-width:0;scroll-snap-align:start;background:var(--mist);border-radius:28px;padding:12px 12px 24px}
+.coaches>div>a{display:block;aspect-ratio:2/3;background:linear-gradient(160deg,#DDF2F8,#BFE6F1);border-radius:20px;overflow:hidden;margin-bottom:18px}
+.coaches img{display:block;width:100%;height:100%;object-fit:contain;margin:0}
+.coaches h3,.coaches .role,.coaches p{padding:0 10px}
+.coaches p{margin:8px 0 0;color:var(--steel);font-weight:400;font-size:14px}
+.coaches p.clamp{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.more{display:inline-flex;align-items:center;gap:8px;margin:12px 10px 0;padding:10px 20px;border:0;border-radius:999px;background:var(--grad);color:var(--ink);font:600 13px Montserrat,sans-serif;cursor:pointer;box-shadow:0 10px 22px -10px rgba(77,184,212,.95);transition:filter .2s,transform .2s}
+.more:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.more::after{content:"";width:7px;height:7px;border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg) translate(-2px,-2px)}
+p.open+.more::after{transform:rotate(225deg) translate(-1px,-1px)}
+.cb{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;border:1px solid rgba(255,255,255,.55);padding:0;cursor:pointer;color:var(--white);background:linear-gradient(135deg,#0B1215 0%,#12485A 52%,#6FD0E6 100%);box-shadow:0 14px 28px -12px rgba(18,128,157,.75),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .25s,box-shadow .25s,filter .25s}
+.cb svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.cb:hover:not(:disabled){transform:translateY(-2px) scale(1.05);filter:brightness(1.1);box-shadow:0 18px 34px -12px rgba(77,184,212,.9),inset 0 1px 0 rgba(255,255,255,.4)}
+.cb:active:not(:disabled){transform:scale(.96)}
+.cb:disabled{cursor:default;color:#7FA3B0;background:linear-gradient(135deg,#FFFFFF 0%,#E4F5FA 55%,#C4EBF5 100%);border-color:var(--line);box-shadow:none}
+.cnav{display:flex;gap:14px;justify-content:center;margin-top:24px}
+.smore{display:flex;justify-content:center;margin-top:20px}
+.big{display:inline-flex;align-items:center;gap:10px;padding:15px 32px;border:0;border-radius:999px;background:var(--ink);color:var(--white);font:600 15px Montserrat,sans-serif;cursor:pointer;box-shadow:0 16px 34px -14px rgba(11,18,21,.7);transition:transform .2s,background .2s}
+.big:hover{background:#17323c;transform:translateY(-1px)}
+.big::after{content:"";width:8px;height:8px;border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg) translate(-2px,-2px)}
+.big.open::after{transform:rotate(225deg) translate(-1px,-1px)}
+.col tr.x{display:none}.role{color:var(--sea-d);font-size:13px;font-weight:600;margin-top:4px}
+.sub{font-size:22px;margin:48px 0 20px}#d-coaches .sub{margin-top:0}
+.docs{columns:2;column-gap:16px;padding:0;margin:0;list-style:none}
+.docs li{padding:18px 22px;margin-bottom:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:20px;break-inside:avoid;color:#E4F5FA;font-weight:500;display:flex;align-items:center;gap:14px}
+.docs li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--grad)}
+.docs li a{color:var(--white);text-decoration:none;font-weight:600;flex:1}
+.docs li:hover{background:rgba(255,255,255,.14)}
+details{background:var(--mist);border-radius:22px;margin-bottom:12px;overflow:hidden}
+summary{font:600 17px Montserrat,sans-serif;cursor:pointer;list-style:none;padding:22px 28px;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:400;font-size:26px;line-height:1;color:var(--sea-d);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p,details ol,details h4{margin:0 28px 14px}
+details p{color:var(--steel);font-weight:400}
+details ol{padding-left:20px;color:var(--steel);font-weight:400}
+details h4{font:600 15px Montserrat,sans-serif;margin-top:4px}
+details>:last-child{margin-bottom:24px}
+form{display:grid;gap:20px;max-width:620px}
+label{display:grid;gap:6px;font-weight:600;font-size:13px;color:var(--steel)}
+input,select,textarea{font:400 16px Montserrat,sans-serif;padding:14px 18px;border:1px solid #BFE0EA;border-radius:16px;background:var(--white);color:var(--ink)}
+input:focus,select:focus,textarea:focus{border-color:var(--sea2);box-shadow:0 0 0 4px rgba(124,207,226,.35);outline:0}
+.chk{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:13px;color:var(--ink)}
+.chk input{margin-top:2px;padding:0;width:20px;height:20px;flex:none;accent-color:var(--sea-d)}
+.hp{position:absolute;left:-9999px}
+#msg{min-height:1.6em;font-weight:600;font-size:14px;color:var(--sea-d)}
+.pick{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+.pick legend{padding:0;margin-bottom:10px;font-size:13px;font-weight:600;color:var(--steel)}
+.pick label{position:relative;display:block}
+.pick input{position:absolute;opacity:0}
+.pick span{display:block;border:1px solid #BFE0EA;background:var(--white);padding:12px 20px;border-radius:999px;font-weight:600;font-size:14px;color:var(--ink);cursor:pointer;transition:all .2s}
+.pick input:checked+span{background:var(--grad);border-color:transparent;box-shadow:0 8px 20px -8px rgba(77,184,212,.8)}
+.pick input:focus-visible+span{outline:2px solid var(--sea-d);outline-offset:3px}
+.seg-f{border:0;padding:0;margin:0;display:grid;gap:20px}
+.seg-f[hidden]{display:none}
+.msgr{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:32px;font-weight:600;font-size:14px}
+.msgr a{padding:10px 20px;border-radius:999px;background:var(--white);border:1px solid #BFE0EA;text-decoration:none}
+.msgr a:hover{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.dark2{color:var(--white);background:radial-gradient(700px 380px at 10% 0%,rgba(124,207,226,.3),transparent 65%),linear-gradient(135deg,#0B1215,#0F3340);margin:28px 0;border-radius:44px}
+.dark2 section{background:none;box-shadow:none;border:0;margin:0}
+.dark2 a{color:var(--sea)}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin:0 0 32px}
+.quotes figure{margin:0;padding:28px;border-radius:26px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+blockquote{margin:0 0 18px;font:400 17px/1.55 Montserrat,sans-serif}
+figcaption{color:#8FC3D2;font-size:13px;font-weight:400}
+footer{background:radial-gradient(600px 260px at 90% 0%,rgba(124,207,226,.16),transparent 70%),linear-gradient(180deg,#0B1215,#06161B);color:#9DBBC6;padding:38px 0 24px;margin-top:28px;border-radius:44px 44px 0 0;font-size:13.5px;font-weight:400;line-height:1.55}
+footer p{margin:0 0 8px}
+footer a{color:var(--white);text-decoration:none}
+footer img{height:46px;display:block;margin-bottom:14px}
+.fg{display:grid;grid-template-columns:1fr 1.1fr 1.7fr;gap:40px;align-items:start}
+.fn{color:var(--white);font-weight:600;font-size:14px;line-height:1.4}
+.fh,.req summary{display:block;margin:0 0 12px;font:600 11.5px Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--sea);list-style:none}
+.req summary::-webkit-details-marker{display:none}
+.fc p a:hover{color:var(--sea)}
+.fs{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.fs a{padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font-weight:600;font-size:13px;transition:background .2s}
+.fs a:hover{background:rgba(124,207,226,.22)}
+footer details.req{background:none;border-radius:0;margin:0;overflow:visible}.req summary{pointer-events:none;padding:0;display:block}.req summary::after{content:none}
+.req dl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px 16px;margin:0!important}
+.req dl>div{min-width:0}
+.req dl>div{grid-column:span 2}.req dl>div.w3{grid-column:span 3}.req dl>div.w6{grid-column:1/-1}
+.req dt{font-size:11px;color:#6E919E;margin:0}
+.req dd{margin:0;color:#E4F5FA;font-weight:500;font-size:13px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.footer-x{}.fb{font-size:12.5px;margin:0}
+.fb a{color:#9DBBC6;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(157,187,198,.4)}
+.fb a:hover{color:var(--sea)}
+@media(max-width:780px){
+body{font-size:14.5px;line-height:1.6}
+.w{padding:0 12px}
+header{padding:8px 0}
+header img{height:34px}
+nav a:not(:last-child){display:none}
+nav a:last-child{margin-left:0;padding:8px 16px;font-size:13px}
+.dark{border-radius:0 0 28px 28px}
+h1{font-size:27px;line-height:1.14;margin-bottom:16px}
+h2{font-size:23px;margin-bottom:18px}
+h3{font-size:16px}
+.hero{grid-template-columns:1fr;padding:30px 0 38px;gap:24px}
+.lead{font-size:15px;margin-bottom:20px}
+.btn{padding:13px 22px;font-size:13px}
+.btn.ghost{margin:10px 0 0}
+.note{font-size:12px;margin-top:14px}
+.hero-img{width:72%;max-width:290px;margin:0 auto;border-radius:20px}
+.proof{grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.proof>div{padding:14px 12px;border-radius:16px}
+.proof b{font-size:13.5px}
+.proof span{font-size:12px}
+section{padding:24px 14px;border-radius:24px;margin:12px 0}
+.dark2{border-radius:28px;margin:12px 0}
+.row{grid-template-columns:1fr;gap:4px;padding:16px;border-radius:16px;margin-bottom:10px}
+.row p{font-size:14px}
+.small{font-size:13px}
+.ladder li{padding:7px 13px;font-size:12.5px}
+.coaches{gap:12px}
+.coaches>div{flex-basis:calc((100% - 16px)/2);padding:8px 8px 14px;border-radius:20px}
+.coaches>div>a{margin-bottom:10px;border-radius:14px}
+.coaches h3{font-size:14px;line-height:1.25}
+.coaches .role{font-size:11.5px}
+.coaches p{font-size:12.5px;line-height:1.5}
+.coaches p.clamp{-webkit-line-clamp:3}
+.coaches h3,.coaches .role,.coaches p{padding:0 4px}
+.more{margin:10px 4px 0;padding:8px 14px;font-size:12px}
+.cb{width:48px;height:48px}.cb svg{width:20px;height:20px}
+.sub{font-size:19px;margin:32px 0 14px}
+.tw{overflow:visible}
+table{min-width:0;display:block}
+tbody,tr,td{display:block}
+tr:first-child{display:none}
+tr{background:var(--white);border-radius:18px;padding:14px 16px;margin-bottom:10px}
+td{padding:4px 0;border-radius:0!important;font-size:14px}
+td[data-l]::before{content:attr(data-l);display:block;font-size:11.5px;font-weight:600;color:var(--sea-d)}
+td:last-child{padding-top:8px}
+td a{padding:8px 16px;font-size:12.5px}
+.seas button{padding:9px 16px;font-size:13px}.dys{gap:6px}.dy{padding:9px 12px;min-width:0}.dy span{font-size:12.5px}
+.big{padding:14px 26px;font-size:14px}
+.docs{columns:1}
+.docs li{padding:14px 16px;border-radius:16px;font-size:14px}
+summary{padding:16px 18px;font-size:15px}
+details p,details ol,details h4{margin-left:18px;margin-right:18px;font-size:14px}
+details{border-radius:18px}
+form{gap:16px}
+input,select,textarea{font-size:16px;padding:12px 14px}
+.pick span{padding:10px 16px;font-size:13px}
+.msgr a{padding:9px 16px;font-size:13px}
+.quotes{gap:12px}
+.quotes figure{padding:20px;border-radius:20px}
+blockquote{font-size:15px}
+footer{padding:30px 0 22px;font-size:13px;border-radius:28px 28px 0 0;overflow-wrap:anywhere}
+footer img{height:38px;margin-bottom:12px}
+.fg{grid-template-columns:1fr;gap:22px}
+footer details.req{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:14px 16px}
+.req summary{pointer-events:auto;cursor:pointer;margin:0;padding:0;display:flex;justify-content:space-between;align-items:center}
+footer .req summary::after{content:"";width:7px;height:7px;border-right:2px solid var(--sea);border-bottom:2px solid var(--sea);transform:rotate(45deg) translate(-2px,-2px);transition:transform .2s}
+.req[open] summary::after{transform:rotate(225deg) translate(-1px,-1px)}
+.req[open] summary{margin-bottom:12px}
+.req dl{grid-template-columns:1fr 1fr}.req dl>div,.req dl>div.w3,.req dl>div.w6{grid-column:auto}.req dl>div.w3,.req dl>div.w6{grid-column:1/-1}
+h1,h2,h3,p,li,summary{overflow-wrap:break-word}
+}
+.bg,.mscrim,.mnav{display:none}
+.bg{position:relative;width:46px;height:46px;border-radius:15px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);cursor:pointer;padding:0;flex:none;transition:background .25s,border-color .25s}
+.bg i{position:absolute;left:12px;height:2.5px;border-radius:3px;background:var(--grad);box-shadow:0 0 10px rgba(124,207,226,.55);transition:transform .35s cubic-bezier(.2,.8,.2,1),width .3s,opacity .2s,top .3s}
+.bg i:nth-child(1){top:15px;width:22px}
+.bg i:nth-child(2){top:21.5px;width:22px}
+.bg i:nth-child(3){top:28px;width:14px}
+.bg[aria-expanded=true]{background:rgba(124,207,226,.18);border-color:rgba(124,207,226,.55)}
+.bg[aria-expanded=true] i:nth-child(1){top:21.5px;transform:rotate(45deg)}
+.bg[aria-expanded=true] i:nth-child(2){opacity:0;transform:translateX(-8px)}
+.bg[aria-expanded=true] i:nth-child(3){top:21.5px;width:22px;transform:rotate(-45deg)}
+html.mo{overflow:hidden}
+.mscrim{position:fixed;inset:0;z-index:48;background:rgba(5,12,15,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .3s}
+.mnav{position:fixed;left:10px;right:10px;top:62px;z-index:49;max-height:calc(100vh - 76px);max-height:calc(100dvh - 76px);overflow:auto;padding:10px 10px 14px;border-radius:28px;background:linear-gradient(160deg,rgba(20,46,58,.94),rgba(11,18,21,.96));-webkit-backdrop-filter:saturate(180%) blur(26px);backdrop-filter:saturate(180%) blur(26px);border:1px solid rgba(124,207,226,.25);box-shadow:0 30px 70px -20px rgba(0,0,0,.75);opacity:0;transform:translateY(-14px) scale(.98);transform-origin:top right;pointer-events:none;transition:opacity .3s,transform .35s cubic-bezier(.2,.8,.2,1)}
+html.mo .mscrim{opacity:1;pointer-events:auto}
+html.mo .mnav{opacity:1;transform:none;pointer-events:auto}
+.mnav a.l{display:flex;align-items:center;justify-content:space-between;padding:15px 16px;margin-bottom:4px;border-radius:18px;color:#E6F6FA;text-decoration:none;font:600 17px Montserrat,sans-serif;letter-spacing:-.01em;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s,background .2s,color .2s}
+html.mo .mnav a.l{opacity:1;transform:none}
+.mnav a.l:nth-child(1){transition-delay:.04s,.04s,0s,0s}
+.mnav a.l:nth-child(2){transition-delay:.07s,.07s,0s,0s}
+.mnav a.l:nth-child(3){transition-delay:.10s,.10s,0s,0s}
+.mnav a.l:nth-child(4){transition-delay:.13s,.13s,0s,0s}
+.mnav a.l:nth-child(5){transition-delay:.16s,.16s,0s,0s}
+.mnav a.l:nth-child(6){transition-delay:.19s,.19s,0s,0s}
+.mnav a.l:nth-child(7){transition-delay:.22s,.22s,0s,0s}
+.mnav a.l::after{content:"";width:8px;height:8px;border-right:2px solid rgba(124,207,226,.75);border-top:2px solid rgba(124,207,226,.75);transform:rotate(45deg);flex:none}
+.mnav a.l.on{background:rgba(124,207,226,.16);color:var(--sea)}
+.mnav a.l:active{background:rgba(255,255,255,.1)}
+.mcta{display:block;margin:12px 6px 0;padding:16px;text-align:center;border-radius:999px;background:var(--grad);color:var(--ink);font:700 15px Montserrat,sans-serif;text-decoration:none;box-shadow:0 14px 30px -12px rgba(124,207,226,.8)}
+.mcon{display:flex;gap:8px;margin:12px 6px 0;flex-wrap:wrap}
+.mcon a{flex:1 1 auto;text-align:center;padding:11px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.07);color:#E6F6FA;text-decoration:none;font:600 13px Montserrat,sans-serif}
+@media(max-width:1024px){.bg{display:block}.mscrim,.mnav{display:block}header{gap:10px}header>a{margin-right:auto}nav a:not(:last-child){display:none}nav a:last-child{margin-left:0}}
+@media(max-width:780px){.bg{width:42px;height:42px}.bg i{left:10px}.bg i:nth-child(1){top:13px}.bg i:nth-child(2){top:19.5px}.bg i:nth-child(3){top:26px;width:14px}.bg[aria-expanded=true] i:nth-child(1),.bg[aria-expanded=true] i:nth-child(3){top:19.5px}}
+@media(prefers-reduced-motion:reduce){.bg i,.mscrim,.mnav,.mnav a.l{transition:none}}@media(prefers-reduced-motion:reduce){.blade{animation:none}html{scroll-behavior:auto}}</style>
+</head>
+<body>
+<div class="top"><div class="w"><header><a href="#"><img src="assets/logo-light.png" alt="Ice Academy, Ростов-на-Дону"></a><nav><a href="#about">Об Академии</a><a href="#classes">Занятия</a><a href="#schedule">Расписание</a><a href="#competitions">Соревнования</a><a href="#camps">Сборы</a><a href="#coaches">Тренеры</a><a href="#docs">Документы</a><a href="#apply" style="font-weight:600;border-bottom:1px solid">Записаться</a></nav><button type="button" class="bg" id="bg" aria-label="Меню" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button></header></div><div class="blade"></div></div>
+<div class="mscrim" id="mscrim"></div>
+<div class="mnav" id="mnav"><a class="l" href="#about">Об Академии</a><a class="l" href="#classes">Занятия</a><a class="l" href="#schedule">Расписание</a><a class="l" href="#competitions">Соревнования</a><a class="l" href="#camps">Сборы</a><a class="l" href="#coaches">Тренеры</a><a class="l" href="#docs">Документы</a><a class="mcta" href="#apply">Записаться на бесплатное занятие</a><div class="mcon"><a href="tel:+79034018485">Позвонить</a><a href="https://vk.ru/ice_academy_rnd" rel="noopener">ВКонтакте</a><a href="https://max.ru/join/uAiA7mZGc--AWpriT_0dANEnmxaUpfBRInEZXxhdtJI" rel="noopener">MAX</a></div></div>
+<div class="dark">
+<div class="w"><div class="hero"><div>
+<h1>Фигурное катание на коньках в Ростове-на-Дону</h1>
+<p class="lead">От первых шагов на льду до спортивных разрядов. Первое занятие бесплатно.</p>
+<a class="btn" href="#apply">Записаться на бесплатное занятие</a><a class="btn ghost" href="#schedule">Расписание</a>
+<p class="note">Бесплатное занятие доступно всем.</p></div>
+<img class="hero-img" src="assets/hero-photo.jpg" alt="Тренер Ice Academy на льду" width="696" height="870"></div></div>
+</div>
+
+<div class="w">
+<div class="proof"><div><b>Мастера спорта России и КМС</b><span>в тренерской команде Академии</span></div><div><b>Ice Vision</b><span>участница мирового ледового шоу среди тренеров</span></div><div><b>Чемпионаты России</b><span>участники сезонов 2022/23, 2023/24 и 2024/25</span></div><div><b>Призёр этапа Гран-при России</b><span>сезон 2022/23</span></div></div>
+
+<section id="about">
+  <h2>Об Академии</h2>
+  <div class="row "><h3>История</h3><p>Ice Academy работает в Ростове-на-Дону с 2022 года. Сегодня в Академии около 100 воспитанников, 50 из них имеют спортивные разряды. Занятия проходят в спортивном комплексе «Победа» в селе Чалтырь: ледовая арена, спортивный зал и зал хореографии.</p></div>
+</section>
+
+<section id="classes">
+  <h2>Занятия</h2>
+  <div id="d-classes"></div>
+<ul class="ladder"><li>3 юношеский</li><li>2 юношеский</li><li>1 юношеский</li><li>3 спортивный</li><li>2 спортивный</li><li>1 спортивный</li><li>КМС</li><li>МС</li><li>МСМК</li></ul>
+  <p style="color:var(--steel);font-weight:300;font-size:14px">Разряды присваиваются по ЕВСК. Актуальные требования: <a href="https://fsrussia.ru/dokumenty/12-obshchie-dokumenty.html" rel="noopener">Федерация фигурного катания России</a>.</p>
+</section>
+
+<section id="schedule">
+  <h2>Расписание</h2>
+  <div class="seas" id="d-seas"></div>
+  <div class="tw"><table id="d-sched"></table></div>
+  <p class="small" id="d-sn" style="margin:14px 0 0">ОФП — общая физическая подготовка. Доп. лёд — дополнительные занятия на льду.</p>
+  <div class="smore"><button type="button" class="big" id="d-smore" hidden></button></div>
+</section>
+
+<section id="competitions">
+  <h2>Соревнования</h2>
+  <div id="d-comp"></div>
+</section>
+
+<section id="camps">
+  <h2>Сборы и интенсивы</h2>
+  <p class="lead" id="d-ci" style="max-width:62ch">Регулярные сборы: лёд, ОФП, хореография, разбор программ.</p>
+  <div id="d-camps"></div>
+</section>
+
+<section id="coaches">
+  <h2>Тренеры и спортсмены</h2>
+  <div class="car" id="d-coaches"></div>
+  <div id="d-ath"></div>
+</section>
+
+</div>
+<div class="dark2"><div class="w">
+<section id="reviews">
+  <h2>Отзывы</h2>
+  <div class="quotes" id="d-rev"></div>
+  <p style="font-weight:300">Все отзывы: <a id="d-ya" href="https://yandex.ru/maps/org/pobeda/41946186462/" rel="noopener">Яндекс Карты</a><span id="d-yx">. Рейтинг катка 4,7, 137 оценок.</span></p>
+</section>
+</div></div>
+<div class="w">
+<section id="docs">
+  <h2>Документы</h2>
+  <ul class="docs" id="d-docs"></ul>
+</section>
+
+<section id="faq">
+  <h2>Вопросы</h2>
+  <details><summary>Нужно ли уметь кататься?</summary><p>Нет, есть группы для тех, кто ещё не стоял на коньках.</p></details>
+  <details><summary>Как проходит бесплатное занятие?</summary><p>Что надеть на лёд и в зал, смотрите в вопросе ниже.</p></details>
+  <details><summary>Что надеть на занятие?</summary><h4>На лёд</h4><ol><li>Термобельё либо колготки с нательной маечкой</li><li>Свитер или водолазка</li><li>Утеплённый спортивный костюм</li><li>Перчатки (обязательно)</li><li>Тонкая шапочка или повязка, которая закрывает уши</li><li>Жилетка</li></ol><h4>В зал</h4><ol><li>Шорты или лосины</li><li>Футболка</li><li>Кроссовки (не кеды)</li><li>Скакалка</li><li>Бутылочка с водой</li></ol></details>
+  <details><summary>Какие документы нужны для записи?</summary><ol><li>Копия свидетельства о рождении с пропиской</li><li>Копия паспорта одного из родителей</li><li>Справка от врача, что нет противопоказаний к занятиям спортом</li><li>Спортивная страховка</li><li><a href="docs/dogovor.pdf">Договор</a></li><li><a href="soglasie.html">Согласие на обработку персональных данных</a></li></ol></details>
+  <details><summary>Нужна ли медицинская справка?</summary><p>Да, нужна справка от врача об отсутствии противопоказаний к занятиям спортом.</p></details>
+  </section>
+
+<section id="apply">
+  <h2>Записаться на бесплатное занятие</h2>
+  <form id="f" novalidate>
+    <fieldset class="pick"><legend>На каком вы этапе?</legend>
+      <label><input type="radio" name="segment" value="plan"><span>Только планирую</span></label>
+      <label><input type="radio" name="segment" value="start"><span>Недавно начал(а)</span></label>
+      <label><input type="radio" name="segment" value="amateur"><span>Хочу на старты</span></label>
+      <label><input type="radio" name="segment" value="sport"><span>Хочу разряды</span></label>
+    </fieldset>
+    <fieldset class="seg-f" data-seg="plan" hidden disabled>
+      <label>Возраст занимающегося<input name="age" type="number" min="2" max="99"></label>
+      <label>Есть ли свои коньки<select name="level"><option>Нет</option><option>Да</option></select></label>
+      <label>Удобное время<select name="extra"><option>Утро</option><option>Вечер</option><option>Выходные</option></select></label>
+    </fieldset>
+    <fieldset class="seg-f" data-seg="start" hidden disabled>
+      <label>Возраст<input name="age" type="number" min="2" max="99"></label>
+      <label>Сколько уже занимаетесь<select name="level"><option>Меньше месяца</option><option>1–6 месяцев</option><option>Больше 6 месяцев</option></select></label>
+      <label>Удобное время<select name="extra"><option>Утро</option><option>Вечер</option><option>Выходные</option></select></label>
+    </fieldset>
+    <fieldset class="seg-f" data-seg="amateur" hidden disabled>
+      <label>Возраст<input name="age" type="number" min="2" max="99"></label>
+      <label>Что уже умеете<input name="level" placeholder="например, вращения, дорожки шагов"></label>
+      <label>Участвовали ли в соревнованиях<select name="extra"><option>Нет</option><option>Да</option></select></label>
+    </fieldset>
+    <fieldset class="seg-f" data-seg="sport" hidden disabled>
+      <label>Возраст спортсмена<input name="age" type="number" min="2" max="40"></label>
+      <label>Текущий разряд<input name="level" placeholder="например, 2 юношеский или нет"></label>
+      <label>Занимается ли у другого тренера<select name="extra"><option>Нет</option><option>Да</option></select></label>
+    </fieldset>
+    <label>Имя<input name="name" required autocomplete="name"></label>
+    <label>Телефон<input name="phone" type="tel" required autocomplete="tel" placeholder="+7"></label>
+    <label>Email (необязательно)<input name="email" type="email" autocomplete="email"></label>
+    <label>Комментарий<textarea name="comment" rows="2"></textarea></label>
+    <label class="chk"><input type="checkbox" name="camps" value="1"><span>Интересуют также сборы и интенсивы</span></label>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label class="chk"><input type="checkbox" name="consent" required><span>Даю <a href="soglasie.html" target="_blank">согласие на обработку персональных данных</a></span></label>
+    <p class="small" style="margin:0">Ознакомиться с <a href="privacy.html" target="_blank">Политикой обработки персональных данных</a>. Если запись для ребёнка, заявку подаёт его родитель или законный представитель.</p>
+    <div><button class="btn" type="submit">Отправить заявку</button></div>
+    <div id="msg" role="status"></div>
+  </form>
+  <div class="msgr"><span style="font-weight:300">Или напишите нам:</span><a href="https://vk.ru/ice_academy_rnd" rel="noopener">ВКонтакте</a><a href="https://max.ru/join/uAiA7mZGc--AWpriT_0dANEnmxaUpfBRInEZXxhdtJI" rel="noopener">MAX</a><a href="tel:+79034018485">+7 903 401 84 85</a><a href="mailto:kraynukova@rambler.ru">kraynukova@rambler.ru</a></div>
+</section>
+
+</div>
+
+<footer><div class="w">
+  <div class="fg">
+    <div class="fc"><img src="assets/logo-light.png" alt="Ice Academy, Ростов-на-Дону"><p class="fn">АНО СК ФКК «ЛЕДОВАЯ АКАДЕМИЯ_РНД»</p><p class="fb"><a href="privacy.html">Политика конфиденциальности</a></p></div>
+    <div class="fc"><span class="fh">Контакты</span><p>Адрес: Ростовская область, с. Чалтырь, ул. Синявская, 19Б (ледовый каток имени 75-летия Победы, спортивный комплекс «Победа»).</p><p><a href="tel:+79034018485">+7 903 401 84 85</a>, <a href="mailto:kraynukova@rambler.ru">kraynukova@rambler.ru</a></p><div class="fs"><a href="https://vk.ru/ice_academy_rnd" rel="noopener">ВКонтакте</a><a href="https://max.ru/join/uAiA7mZGc--AWpriT_0dANEnmxaUpfBRInEZXxhdtJI" rel="noopener">MAX</a></div></div>
+    <details class="fc req" open><summary>Реквизиты</summary><dl>
+      <div><dt>ИНН</dt><dd>6164148127</dd></div><div><dt>КПП</dt><dd>616401001</dd></div><div><dt>ОГРН</dt><dd>1266100001793</dd></div>
+      <div><dt>БИК</dt><dd>046015602</dd></div><div><dt>ИНН банка</dt><dd>7707083893</dd></div><div><dt>КПП банка</dt><dd>616143002</dd></div>
+      <div class="w3"><dt>Расчётный счёт</dt><dd>40703810052740000333</dd></div><div class="w3"><dt>Корр. счёт</dt><dd>30101810600000000602</dd></div>
+      <div class="w6"><dt>Банк</dt><dd>Юго-Западный банк ПАО Сбербанк</dd></div>
+    </dl></details>
+  </div>
+</div></footer>
+
+<script src="data.js"></script>
+<script>
+const D=window.SITE||{},S=D.settings||{},$=i=>document.getElementById(i);
+const E=s=>String(s??'').replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const U=u=>/^[^:]*$|^(https?:\/\/|mailto:|tel:)/i.test(u)?E(u):'#';
+const L=(a,t)=>`<a href="${U(a)}" rel="noopener">${E(t)}</a>`;
+const R=(h,p,c='')=>`<div class="row ${c}"><h3>${h}</h3><p>${p}</p></div>`;
+const T=(i,t)=>{const e=$(i);e.textContent=t||'';e.hidden=!t};
+const P=(a,b)=>b?` ${a}${E(b)}.`:'';
+const AP=(i,h)=>$(i).insertAdjacentHTML('beforeend',h);
+const PM={'Новичкам':'plan','Любителям':'amateur','Спорт и разряды':'sport'};
+const TG=c=>c.title&&c.type?`<span class="small">${E(c.type)}</span><br>`:'';
+const IM=c=>c.photo?`<img class="evi" src="${U(c.photo)}" alt="${E(c.title||'')}" loading="lazy">`:'';
+const NO='<p class="none">Пока ничего не нашлось.</p>';
+AP('d-classes',(D.classes||[]).map(c=>R(E(c.title||c.type),TG(c)+E(c.text)+` <a href="#apply" data-pick="${PM[c.type]||'plan'}">${c.type==='Спорт и разряды'?'Записаться на просмотр':'Записаться'}</a>`)).join(''));
+const SC=D.schedule||[],SS=[...new Set(SC.map(r=>r.season||''))];
+const GR=g=>{const m=String(g).match(/^([^:]+):\s*(.+)$/);return m?`<b>${E(m[1])}</b><br><span class="gs">${E(m[2])}</span>`:`<b>${E(g)}</b>`};
+const DAY=s=>{const m=String(s).match(/^\s*([^\d:][^:]{0,14}):\s*(.*)$/),d=m?m[1].trim():'',r=m?m[2].trim():String(s).trim(),p=r.split(', '),ok=p.every(x=>/^\d{1,2}:\d{2}/.test(x));return `<div class="dy">${d?`<b>${E(d)}</b>`:''}${ok?p.map(x=>{const q=x.match(/^(\S+)\s*(.*)$/);return `<span><i>${E(q[1])}</i> ${E(q[2])}</span>`}).join(''):`<span>${E(r)}</span>`}</div>`};
+function drawS(s){
+ const rs=SC.filter(r=>(r.season||'')===s),hc=rs.some(r=>r.coach),n=rs.length-2,b=$('d-smore');
+ $('d-sched').innerHTML=`<tr><th>Группа</th><th>Дни и время</th>${hc?'<th>Тренер</th>':''}<th></th></tr>`+rs.map((r,i)=>`<tr${i>1?' class="x"':''}><td data-l="Группа">${GR(r.group)}</td><td data-l="Дни и время"><div class="dys">${(r.days||'').split('\n').filter(x=>x.trim()).map(DAY).join('')}</div></td>${hc?`<td data-l="Тренер">${E(r.coach)}</td>`:''}<td><a href="#apply">Записаться</a></td></tr>`).join('');
+ $('d-sched').classList.toggle('col',n>0);b.hidden=n<=0;b.classList.remove('open');b.textContent='Раскрыть расписание · ещё '+n;b.dataset.n=n;
+ document.querySelectorAll('#d-seas button').forEach(x=>x.classList.toggle('on',x.dataset.s===s))}
+$('d-seas').innerHTML=SS.filter(Boolean).map(s=>`<button type="button" data-s="${E(s)}">${E(s)}</button>`).join('');
+$('d-seas').onclick=e=>{const b=e.target.closest('button');if(b)drawS(b.dataset.s)};
+drawS(SS[0]||'');
+$('d-sched').hidden=!SC.length;
+const CM=D.competitions||[];
+AP('d-comp',CM.length?CM.map(c=>R(E(c.title||c.type),IM(c)+TG(c)+E(c.text)+(c.links||'').split('\n').map(l=>l.split('|')).filter(a=>a[1]&&a[1].trim()).map((a,i)=>(i?', ':' ')+L(a[1].trim(),a[0].trim())).join(''))).join(''):NO);
+const CP=D.camps||[];
+AP('d-camps',CP.length?CP.map(c=>R((c.type?`<span class="tg">${E(c.type)}</span>`:'')+E(c.dates),IM(c)+`<b>${E(c.title)}</b><br>${E(c.place)}${c.place?'.':''}`+P('Для кого: ',c.who)+P('В программе: ',c.program)+P('Мест: ',c.seats)+' <a href="#apply">Записаться</a>','ev')).join(''):NO);
+const C=k=>(D.coaches||[]).filter(c=>(c.kind||'coach')===k).map(c=>`<div>${c.photo?`<a href="${U(c.photo)}" target="_blank"><img src="${U(c.photo)}" alt="${E(c.name)}" loading="lazy"></a>`:''}<h3>${E(c.name)}</h3><div class="role">${E(c.role)}</div>${c.text?`<p class="clamp">${E(c.text)}</p><button type="button" class="more" hidden>Развернуть</button>`:''}</div>`).join('');
+const CAR=h=>`<div class="coaches">${h}</div><div class="cnav"><button type="button" class="cb" data-d="-1" aria-label="Назад"><svg viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button><button type="button" class="cb" data-d="1" aria-label="Вперёд"><svg viewBox="0 0 24 24"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></button></div>`;
+$('d-coaches').innerHTML='<h3 class="sub">Тренеры Академии</h3>'+CAR(C('coach'));
+const A=C('athlete');$('d-ath').innerHTML=A?`<h3 class="sub">Спортсмены Академии</h3><div class="car">${CAR(A)}</div>`:'';
+function nav(t){const c=t.closest('.car'),b=c.querySelectorAll('.cb');b[0].disabled=t.scrollLeft<4;b[1].disabled=t.scrollLeft+t.clientWidth>=t.scrollWidth-4;c.querySelector('.cnav').hidden=t.scrollWidth<=t.clientWidth+4}
+function fit(){document.querySelectorAll('.coaches p').forEach(p=>{const b=p.nextElementSibling;if(b&&!p.classList.contains('open'))b.hidden=!(p.scrollHeight>p.clientHeight+1)});document.querySelectorAll('.coaches').forEach(nav)}
+document.querySelectorAll('.coaches').forEach(t=>t.addEventListener('scroll',()=>nav(t)));
+addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts)document.fonts.ready.then(fit);fit();
+document.addEventListener('click',e=>{
+ const m=e.target.closest('.more');
+ if(m){const p=m.previousElementSibling,o=p.classList.toggle('open');p.classList.toggle('clamp',!o);m.textContent=o?'Скрыть':'Развернуть';return}
+ const b=e.target.closest('.cb');
+ if(b){const t=b.closest('.car').querySelector('.coaches'),g=parseFloat(getComputedStyle(t).columnGap)||0,w=t.children[0].offsetWidth+g;t.scrollBy({left:b.dataset.d*w*Math.max(1,Math.round(t.clientWidth/w)),behavior:'smooth'});return}
+ if(e.target.closest('#d-smore')){const s=$('d-sched'),x=e.target.closest('#d-smore'),c=s.classList.toggle('col');x.classList.toggle('open',!c);x.textContent=c?'Раскрыть расписание · ещё '+x.dataset.n:'Скрыть расписание'}
+});
+AP('d-rev',(D.reviews||[]).map(r=>`<figure><blockquote>${E(r.text)}</blockquote><figcaption>${E(r.author)}</figcaption></figure>`).join(''));if(S.scheduleNote)$('d-sn').textContent=S.scheduleNote;if(S.campsIntro)$('d-ci').textContent=S.campsIntro;if(S.yandexUrl)$('d-ya').href=U(S.yandexUrl);
+const RT=S.rating,RC=parseInt(S.ratingCount);
+if(RT||RC){const w=n=>n%100>10&&n%100<20?'оценок':[,'оценка','оценки','оценки','оценки'][n%10]||'оценок';$('d-yx').textContent='. '+(RT?'Рейтинг катка '+RT:'')+(RT&&RC?', ':'')+(RC?RC+' '+w(RC):'')+'.'}
+AP('d-docs',(D.docs||[]).map(d=>`<li>${d.url?L(d.url,d.title):E(d.title)}</li>`).join(''));</script>
+<script>
+const f=document.getElementById('f'),m=document.getElementById('msg'),segs=document.querySelectorAll('.seg-f');
+function pick(v){
+  document.querySelectorAll('input[name=segment]').forEach(r=>r.checked=r.value===v);
+  segs.forEach(x=>{const on=x.dataset.seg===v;x.hidden=!on;x.disabled=!on});
+}
+document.querySelectorAll('[data-pick]').forEach(a=>a.addEventListener('click',()=>pick(a.dataset.pick)));
+f.addEventListener('change',e=>{if(e.target.name==='segment')pick(e.target.value)});
+f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(!f.segment.value){m.textContent='Выберите группу.';return}
+  if(!f.name.value.trim()||f.phone.value.replace(/\D/g,'').length<10){m.textContent='Укажите имя и телефон полностью.';return}
+  if(!f.consent.checked){m.textContent='Нужно согласие на обработку персональных данных.';return}
+  m.textContent='Отправляем…';
+  try{
+    const r=await fetch('/api/lead',{method:'POST',body:new FormData(f)});
+    if(r.ok){m.textContent='Заявка отправлена. Мы свяжемся с вами.';f.reset();pick('')}
+    else{const d=await r.json().catch(()=>({}));m.textContent=d.detail||'Не получилось отправить. Позвоните нам.'}
+  }catch(err){m.textContent='Демо-режим: сервер приёма заявок ещё не подключён.'}
+});
+</script>
+<script>
+const bg=document.getElementById('bg'),ms=document.getElementById('mnav'),HT=document.documentElement;
+function mo(o){HT.classList.toggle('mo',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Закрыть меню':'Меню');
+ if(o){const y=document.querySelector('.top').getBoundingClientRect().bottom+8;ms.style.top=y+'px';ms.style.maxHeight=(innerHeight-y-12)+'px';let cur='';ms.querySelectorAll('a.l').forEach(a=>{const s=document.getElementById(a.getAttribute('href').slice(1));if(s&&s.getBoundingClientRect().top<=160)cur=a.getAttribute('href')});ms.querySelectorAll('a.l').forEach(a=>a.classList.toggle('on',a.getAttribute('href')===cur))}}
+bg.onclick=()=>mo(!HT.classList.contains('mo'));
+const rq=document.querySelector('footer .req');let wd=innerWidth>780;rq.open=wd;addEventListener('resize',()=>{const w=innerWidth>780;if(w!==wd){wd=w;rq.open=w}});
+document.getElementById('mscrim').onclick=()=>mo(false);
+ms.addEventListener('click',e=>{if(e.target.closest('a'))mo(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape')mo(false)});
+addEventListener('resize',()=>{if(innerWidth>1024)mo(false)});
+</script>
+</body>
+</html>
